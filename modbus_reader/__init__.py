@@ -5,4 +5,4 @@ __version__ = "1.0.0"
 __author__ = "Robin Lesting"
 __copyright__ = "© 2026 Robin Lesting"
 # Projektseite (z.B. GitHub-Repository); leer = im Über-Dialog nicht anzeigen
-__url__ = ""
+__url__ = "https://github.com/robinlest/Modbus-Reader"

@@ -1,0 +1,28 @@
+{
+  "name": "Hager flow – Zähler (Unit 30–37)",
+  "manufacturer": "Hager",
+  "model": "flow XEM470 (R1)",
+  "notes": "Unit-ID 30 = erster Zähler (meist der Netzanschluss-Zähler, z.B. EM400), 31–37 = weitere Zähler. Holding-Register. Energie wird als float64 in Wh geliefert, hier mit Faktor 0,001 in kWh angezeigt. Bedeutung negativer Energiewerte je Phase ist von Hager nicht dokumentiert.",
+  "address_offset": 0,
+  "default_port": 502,
+  "default_unit_id": 30,
+  "points": [
+    {"name": "Zähler-Nr.", "address": 4097, "type": "uint16"},
+    {"name": "Zähler-Name", "address": 4098, "type": "string", "count": 50},
+    {"name": "Zähler-Typ", "address": 4148, "type": "uint16", "description": "1 Netz (Root), 2 zusätzlich, 3 Erzeugung, 4 Verbrauch, 5 Farm, 7 Wallbox, 8 Farm zusätzlich"},
+    {"name": "Verbunden", "address": 4149, "type": "uint16", "description": "1 = verbunden"},
+    {"name": "In Betrieb", "address": 4150, "type": "uint16", "description": "1 = arbeitet"},
+    {"name": "Aktive Phasen", "address": 4152, "type": "uint16", "description": "Bitfeld: 1 = L1, 2 = L2, 4 = L3, 7 = alle"},
+    {"name": "Leistung gesamt", "address": 4153, "type": "int32", "unit": "W"},
+    {"name": "Leistung L1", "address": 4155, "type": "int32", "unit": "W"},
+    {"name": "Leistung L2", "address": 4157, "type": "int32", "unit": "W"},
+    {"name": "Leistung L3", "address": 4159, "type": "int32", "unit": "W"},
+    {"name": "Spannung L1", "address": 4161, "type": "uint16", "unit": "V"},
+    {"name": "Spannung L2", "address": 4162, "type": "uint16", "unit": "V"},
+    {"name": "Spannung L3", "address": 4163, "type": "uint16", "unit": "V"},
+    {"name": "Energie gesamt", "address": 4164, "type": "float64", "scale": 0.001, "unit": "kWh"},
+    {"name": "Energie L1", "address": 4168, "type": "float64", "scale": 0.001, "unit": "kWh"},
+    {"name": "Energie L2", "address": 4172, "type": "float64", "scale": 0.001, "unit": "kWh"},
+    {"name": "Energie L3", "address": 4176, "type": "float64", "scale": 0.001, "unit": "kWh"}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Eastron SDM630 (Energiezähler)",
+  "manufacturer": "Eastron",
+  "model": "SDM630 Modbus V2",
+  "notes": "Werte liegen als float32 in Input-Registern. Original ist RS485 (Modbus RTU, Standard 9600 Baud 8N1, ID 1): über ein Modbus-TCP-Gateway anbinden. Adressen hier sind Protokoll-Adressen (0-basiert); im Handbuch steht z.B. 30001 für Adresse 0.",
+  "address_offset": 0,
+  "default_port": 502,
+  "default_unit_id": 1,
+  "points": [
+    {"name": "Spannung L1", "address": 0, "table": "input", "type": "float32", "unit": "V"},
+    {"name": "Spannung L2", "address": 2, "table": "input", "type": "float32", "unit": "V"},
+    {"name": "Spannung L3", "address": 4, "table": "input", "type": "float32", "unit": "V"},
+    {"name": "Strom L1", "address": 6, "table": "input", "type": "float32", "unit": "A"},
+    {"name": "Strom L2", "address": 8, "table": "input", "type": "float32", "unit": "A"},
+    {"name": "Strom L3", "address": 10, "table": "input", "type": "float32", "unit": "A"},
+    {"name": "Wirkleistung L1", "address": 12, "table": "input", "type": "float32", "unit": "W"},
+    {"name": "Wirkleistung L2", "address": 14, "table": "input", "type": "float32", "unit": "W"},
+    {"name": "Wirkleistung L3", "address": 16, "table": "input", "type": "float32", "unit": "W"},
+    {"name": "Wirkleistung gesamt", "address": 52, "table": "input", "type": "float32", "unit": "W"},
+    {"name": "Frequenz", "address": 70, "table": "input", "type": "float32", "unit": "Hz"},
+    {"name": "Bezug Wirkenergie", "address": 72, "table": "input", "type": "float32", "unit": "kWh"},
+    {"name": "Wirkenergie gesamt", "address": 342, "table": "input", "type": "float32", "unit": "kWh"}
+  ]
+}

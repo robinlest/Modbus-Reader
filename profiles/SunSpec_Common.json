@@ -1,0 +1,16 @@
+{
+  "name": "SunSpec – Typenschild (alle SunSpec-Geräte)",
+  "manufacturer": "SunSpec",
+  "model": "Common Model 1",
+  "notes": "Funktioniert bei vielen Wechselrichtern (SMA, Fronius, SolarEdge, Kostal, Huawei …), wenn SunSpec im Gerät aktiviert ist. Start meist bei 40000; falls nicht, mit dem Scanner 'SunSpec erkennen' prüfen und den Adress-Offset anpassen.",
+  "address_offset": 0,
+  "default_port": 502,
+  "default_unit_id": 1,
+  "points": [
+    {"name": "SunSpec-Kennung", "address": 40000, "table": "holding", "type": "string", "count": 2, "description": "Muss 'SunS' lauten"},
+    {"name": "Hersteller", "address": 40004, "table": "holding", "type": "string", "count": 16},
+    {"name": "Modell", "address": 40020, "table": "holding", "type": "string", "count": 16},
+    {"name": "Firmware", "address": 40044, "table": "holding", "type": "string", "count": 8},
+    {"name": "Seriennummer", "address": 40052, "table": "holding", "type": "string", "count": 16}
+  ]
+}

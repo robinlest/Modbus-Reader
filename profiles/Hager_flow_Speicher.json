@@ -1,0 +1,16 @@
+{
+  "name": "Hager flow – Speicher (Unit 20)",
+  "manufacturer": "Hager",
+  "model": "flow XEM470 (R1)",
+  "notes": "Unit-ID 20 = Batteriespeicher. Holding-Register, Adressen wie in der Hager-Tabelle. Leistung des Speichers steht im Profil 'System' (Unit 0).",
+  "address_offset": 0,
+  "default_port": 502,
+  "default_unit_id": 20,
+  "points": [
+    {"name": "Unit-Typ", "address": 4096, "type": "uint16", "description": "2 = Speicher"},
+    {"name": "Speicher-Index", "address": 4097, "type": "uint16"},
+    {"name": "DC/DC-Wandler Status", "address": 4098, "type": "uint16", "description": "0 = aus/Fehler, 1 = OK"},
+    {"name": "Batterie Status", "address": 4099, "type": "uint16", "description": "0 = aus/Fehler, 1 = OK"},
+    {"name": "Ladezustand (SoC)", "address": 4100, "type": "uint16", "unit": "%"}
+  ]
+}

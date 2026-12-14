@@ -1,0 +1,16 @@
+{
+  "name": "Hager flow – SG-Ready (Unit 50–59)",
+  "manufacturer": "Hager",
+  "model": "flow XEM470 (R1)",
+  "notes": "Unit-ID 50 = erstes SG-Ready-Gerät (z.B. Wärmepumpe). Holding-Register. Ungetestet: In der geprüften Anlage war kein SG-Ready-Gerät eingerichtet.",
+  "address_offset": 0,
+  "default_port": 502,
+  "default_unit_id": 50,
+  "points": [
+    {"name": "Index", "address": 4097, "type": "uint16"},
+    {"name": "Name", "address": 4098, "type": "string", "count": 50},
+    {"name": "Aktiv", "address": 4150, "type": "uint16", "description": "1 = aktiv"},
+    {"name": "Funktionsstatus", "address": 4151, "type": "int16", "description": "0 OK, -1 Hardwarefehler, -3 SG-Ready-Steuerung antwortet nicht"},
+    {"name": "SG-Ready-Zustand", "address": 4152, "type": "int32", "description": "1 Sperre, 2 Normal, 3 Einschaltempfehlung, 4 Einschaltbefehl"}
+  ]
+}
